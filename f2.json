@@ -1,0 +1,513 @@
+{
+  "type": "flex",
+  "altText": "F2 有圖版",
+  "contents": {
+    "type": "carousel",
+    "contents": [
+      {
+        "type": "bubble",
+        "styles": {
+          "body": {
+            "backgroundColor": "#0B2E63"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "謝宥騏",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#FFFFFF",
+              "wrap": true,
+              "margin": "none"
+            },
+            {
+              "type": "text",
+              "text": "· 謝宥騏｜聚匯國際貿易有限公司 負責人\n· 家具集運找聚匯\n· 裝潢輕鬆就到位",
+              "size": "xs",
+              "weight": "regular",
+              "color": "#9AA9C0",
+              "wrap": true,
+              "margin": "xs"
+            }
+          ],
+          "spacing": "none"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "vertical",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "LINE 詢價",
+                  "size": "xs",
+                  "weight": "bold",
+                  "color": "#FFFFFF",
+                  "wrap": false,
+                  "align": "center"
+                }
+              ],
+              "spacing": "md",
+              "paddingAll": "12px",
+              "backgroundColor": "#C8102E",
+              "cornerRadius": "100px",
+              "action": {
+                "type": "uri",
+                "label": "LINE 詢價",
+                "uri": "https://lin.ee/wn7faUM"
+              }
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "12px",
+          "backgroundColor": "#0B2E63"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://juhui.cardtaiwan.com/img/card1-2d2924f6.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover"
+        }
+      },
+      {
+        "type": "bubble",
+        "styles": {
+          "body": {
+            "backgroundColor": "#0B2E63"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "我們專為誰服務",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#FFFFFF",
+              "wrap": true,
+              "margin": "none"
+            },
+            {
+              "type": "text",
+              "text": "· 我們專為誰服務\n· 設計師、軟裝師、電商、餐飲、家庭、大陸廠商\n· 想從大陸買家具，卻不知道怎麼運回台灣\n· 擔心運費不透明、到場才被亂加價\n· 家具到了台灣，沒人搬上樓、沒人組裝\n· 報關、派送流程複雜，自己搞不定",
+              "size": "xs",
+              "weight": "regular",
+              "color": "#9AA9C0",
+              "wrap": true,
+              "margin": "xs"
+            }
+          ],
+          "spacing": "none"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "vertical",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "LINE 詢價",
+                  "size": "xs",
+                  "weight": "bold",
+                  "color": "#FFFFFF",
+                  "wrap": false,
+                  "align": "center"
+                }
+              ],
+              "spacing": "md",
+              "paddingAll": "12px",
+              "backgroundColor": "#C8102E",
+              "cornerRadius": "100px",
+              "action": {
+                "type": "uri",
+                "label": "LINE 詢價",
+                "uri": "https://lin.ee/wn7faUM"
+              }
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "12px",
+          "backgroundColor": "#0B2E63"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://juhui.cardtaiwan.com/img/card2-97877269.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover"
+        }
+      },
+      {
+        "type": "bubble",
+        "styles": {
+          "body": {
+            "backgroundColor": "#0B2E63"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "我們能為你做什麼",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#FFFFFF",
+              "wrap": true,
+              "margin": "none"
+            },
+            {
+              "type": "text",
+              "text": "· 我們能為你做什麼\n· 海運集運：散櫃、併櫃、整櫃，報關派送一條龍。\n· 台灣家具組裝：運送、上樓、組裝、舊家具清運。\n· 代收代付・驗貨：淘寶、小紅書、拼多多代購代運。\n· 94住研所軟裝：家配師規劃，家具配到好。",
+              "size": "xs",
+              "weight": "regular",
+              "color": "#9AA9C0",
+              "wrap": true,
+              "margin": "xs"
+            }
+          ],
+          "spacing": "none"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "vertical",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "LINE 詢價",
+                  "size": "xs",
+                  "weight": "bold",
+                  "color": "#FFFFFF",
+                  "wrap": false,
+                  "align": "center"
+                }
+              ],
+              "spacing": "md",
+              "paddingAll": "12px",
+              "backgroundColor": "#C8102E",
+              "cornerRadius": "100px",
+              "action": {
+                "type": "uri",
+                "label": "LINE 詢價",
+                "uri": "https://lin.ee/wn7faUM"
+              }
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "12px",
+          "backgroundColor": "#0B2E63"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://juhui.cardtaiwan.com/img/card3-1f5be4b1.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover"
+        }
+      },
+      {
+        "type": "bubble",
+        "styles": {
+          "body": {
+            "backgroundColor": "#0B2E63"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "為什麼選擇聚匯？",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#FFFFFF",
+              "wrap": true,
+              "margin": "none"
+            },
+            {
+              "type": "text",
+              "text": "· 為什麼選擇聚匯？\n· 30 年＋兩岸海運物流實務經驗\n· 散櫃、併櫃、整櫃，各種貨量都能承接\n· 到府組裝，台灣家具一條龍服務",
+              "size": "xs",
+              "weight": "regular",
+              "color": "#9AA9C0",
+              "wrap": true,
+              "margin": "xs"
+            }
+          ],
+          "spacing": "none"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "vertical",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "LINE 詢價",
+                  "size": "xs",
+                  "weight": "bold",
+                  "color": "#FFFFFF",
+                  "wrap": false,
+                  "align": "center"
+                }
+              ],
+              "spacing": "md",
+              "paddingAll": "12px",
+              "backgroundColor": "#C8102E",
+              "cornerRadius": "100px",
+              "action": {
+                "type": "uri",
+                "label": "LINE 詢價",
+                "uri": "https://lin.ee/wn7faUM"
+              }
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "12px",
+          "backgroundColor": "#0B2E63"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://juhui.cardtaiwan.com/img/card4-d3a4db2e.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover"
+        }
+      },
+      {
+        "type": "bubble",
+        "styles": {
+          "body": {
+            "backgroundColor": "#0B2E63"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "從詢價到入厝，四步說清楚",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#FFFFFF",
+              "wrap": true,
+              "margin": "none"
+            },
+            {
+              "type": "text",
+              "text": "· 從詢價到入厝，四步說清楚\n· 詢價：加 LINE 傳商品與收件資訊，先報價。\n· 理貨裝櫃：大陸倉庫驗貨、丈量、裝櫃。\n· 海運報關：整櫃／併櫃海運，報關後派送。\n· 到府組裝：台灣端上樓、組裝、定位。",
+              "size": "xs",
+              "weight": "regular",
+              "color": "#9AA9C0",
+              "wrap": true,
+              "margin": "xs"
+            }
+          ],
+          "spacing": "none"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "vertical",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "LINE 詢價",
+                  "size": "xs",
+                  "weight": "bold",
+                  "color": "#FFFFFF",
+                  "wrap": false,
+                  "align": "center"
+                }
+              ],
+              "spacing": "md",
+              "paddingAll": "12px",
+              "backgroundColor": "#C8102E",
+              "cornerRadius": "100px",
+              "action": {
+                "type": "uri",
+                "label": "LINE 詢價",
+                "uri": "https://lin.ee/wn7faUM"
+              }
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "12px",
+          "backgroundColor": "#0B2E63"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://juhui.cardtaiwan.com/img/card5-b73b6937.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover"
+        }
+      },
+      {
+        "type": "bubble",
+        "styles": {
+          "body": {
+            "backgroundColor": "#0B2E63"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "94住研所",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#FFFFFF",
+              "wrap": true,
+              "margin": "none"
+            },
+            {
+              "type": "text",
+              "text": "· 94住研所\n· 軟裝規劃每坪 1,500 元起：輕奢奶油風、木質侘極風、北歐冷調。\n· 家配師設計規劃，10 萬小資輕鬆成家。\n· 海外源頭工廠嚴選家具，不定期團購。",
+              "size": "xs",
+              "weight": "regular",
+              "color": "#9AA9C0",
+              "wrap": true,
+              "margin": "xs"
+            }
+          ],
+          "spacing": "none"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "vertical",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "LINE 詢價",
+                  "size": "xs",
+                  "weight": "bold",
+                  "color": "#FFFFFF",
+                  "wrap": false,
+                  "align": "center"
+                }
+              ],
+              "spacing": "md",
+              "paddingAll": "12px",
+              "backgroundColor": "#C8102E",
+              "cornerRadius": "100px",
+              "action": {
+                "type": "uri",
+                "label": "LINE 詢價",
+                "uri": "https://lin.ee/wn7faUM"
+              }
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "12px",
+          "backgroundColor": "#0B2E63"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://juhui.cardtaiwan.com/img/card6-bc6c3b25.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover"
+        }
+      },
+      {
+        "type": "bubble",
+        "styles": {
+          "body": {
+            "backgroundColor": "#0B2E63"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "想從大陸運家具？先聊聊",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#FFFFFF",
+              "wrap": true,
+              "margin": "none"
+            },
+            {
+              "type": "text",
+              "text": "· 想從大陸運家具？先聊聊\n· 電話 0958-278-014\n· 官方 LINE 聚匯台灣集運\n· 台灣倉庫 基隆市安樂區樂利三街 12 號",
+              "size": "xs",
+              "weight": "regular",
+              "color": "#9AA9C0",
+              "wrap": true,
+              "margin": "xs"
+            }
+          ],
+          "spacing": "none"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "vertical",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "LINE 詢價",
+                  "size": "xs",
+                  "weight": "bold",
+                  "color": "#FFFFFF",
+                  "wrap": false,
+                  "align": "center"
+                }
+              ],
+              "spacing": "md",
+              "paddingAll": "12px",
+              "backgroundColor": "#C8102E",
+              "cornerRadius": "100px",
+              "action": {
+                "type": "uri",
+                "label": "LINE 詢價",
+                "uri": "https://lin.ee/wn7faUM"
+              }
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "12px",
+          "backgroundColor": "#0B2E63"
+        }
+      }
+    ]
+  }
+}
