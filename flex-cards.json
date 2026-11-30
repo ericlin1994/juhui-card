@@ -471,7 +471,7 @@
         },
         "hero": {
           "type": "image",
-          "url": "https://juhui.cardtaiwan.com/img/card2-514050f9.jpg",
+          "url": "https://juhui.cardtaiwan.com/img/card2-bf16d7cb.jpg",
           "size": "full",
           "aspectRatio": "3:4",
           "aspectMode": "cover",
@@ -1220,65 +1220,16 @@
               "size": "xxs",
               "weight": "regular",
               "color": "#A9B6D0",
-              "wrap": true,
-              "margin": "none",
-              "align": "center"
-            },
-            {
-              "type": "box",
-              "layout": "horizontal",
-              "contents": [
-                {
-                  "type": "box",
-                  "layout": "vertical",
-                  "contents": [
-                    {
-                      "type": "image",
-                      "url": "https://juhui.cardtaiwan.com/img/icon-briefcase-w1.png",
-                      "size": "20px",
-                      "aspectRatio": "1:1",
-                      "aspectMode": "cover",
-                      "flex": 0
-                    },
-                    {
-                      "type": "text",
-                      "text": "逛 94住研所",
-                      "size": "xxs",
-                      "weight": "bold",
-                      "color": "#FFFFFF",
-                      "wrap": true,
-                      "align": "center"
-                    }
-                  ],
-                  "spacing": "xs",
-                  "paddingAll": "10px",
-                  "background": {
-                    "type": "linearGradient",
-                    "angle": "90deg",
-                    "startColor": "#5A6C92",
-                    "endColor": "#2E3E62"
-                  },
-                  "cornerRadius": "100px",
-                  "flex": 1,
-                  "borderWidth": "1px",
-                  "borderColor": "#6E7E9F",
-                  "action": {
-                    "type": "uri",
-                    "label": "逛 94住研所",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=juhui&to=market&u=https%3A%2F%2Fits94home.com"
-                  }
-                }
-              ],
-              "spacing": "none",
-              "margin": "none"
+              "wrap": false,
+              "align": "center",
+              "gravity": "center"
             }
           ],
-          "spacing": "sm",
-          "paddingAll": "12px",
-          "backgroundColor": "#0B1740",
-          "cornerRadius": "18px",
-          "borderWidth": "1px",
-          "borderColor": "#414A6A"
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#112250",
+          "height": "26px",
+          "justifyContent": "center"
         },
         "footer": {
           "type": "box",
@@ -1475,14 +1426,14 @@
         },
         "hero": {
           "type": "image",
-          "url": "https://juhui.cardtaiwan.com/img/card6-f9a22755.jpg",
+          "url": "https://juhui.cardtaiwan.com/img/card6-9ef6db65.jpg",
           "size": "full",
           "aspectRatio": "3:4",
           "aspectMode": "cover",
           "action": {
             "type": "uri",
-            "label": "開啟名片",
-            "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=juhui&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-e5fzkKNp"
+            "label": "逛 94住研所",
+            "uri": "https://its94home.com"
           }
         }
       },

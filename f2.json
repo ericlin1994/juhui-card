@@ -144,7 +144,7 @@
         },
         "hero": {
           "type": "image",
-          "url": "https://juhui.cardtaiwan.com/img/card2-514050f9.jpg",
+          "url": "https://juhui.cardtaiwan.com/img/card2-bf16d7cb.jpg",
           "size": "full",
           "aspectRatio": "3:4",
           "aspectMode": "cover"
@@ -436,7 +436,7 @@
         },
         "hero": {
           "type": "image",
-          "url": "https://juhui.cardtaiwan.com/img/card6-f9a22755.jpg",
+          "url": "https://juhui.cardtaiwan.com/img/card6-9ef6db65.jpg",
           "size": "full",
           "aspectRatio": "3:4",
           "aspectMode": "cover"
