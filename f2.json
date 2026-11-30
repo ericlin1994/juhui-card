@@ -144,7 +144,7 @@
         },
         "hero": {
           "type": "image",
-          "url": "https://juhui.cardtaiwan.com/img/card2-e1d0675f.jpg",
+          "url": "https://juhui.cardtaiwan.com/img/card2-514050f9.jpg",
           "size": "full",
           "aspectRatio": "3:4",
           "aspectMode": "cover"
@@ -363,7 +363,7 @@
         },
         "hero": {
           "type": "image",
-          "url": "https://juhui.cardtaiwan.com/img/card5-86c62a57.jpg",
+          "url": "https://juhui.cardtaiwan.com/img/card5-79fcb77c.jpg",
           "size": "full",
           "aspectRatio": "3:4",
           "aspectMode": "cover"
@@ -436,7 +436,7 @@
         },
         "hero": {
           "type": "image",
-          "url": "https://juhui.cardtaiwan.com/img/card6-16ab80ee.jpg",
+          "url": "https://juhui.cardtaiwan.com/img/card6-f9a22755.jpg",
           "size": "full",
           "aspectRatio": "3:4",
           "aspectMode": "cover"
